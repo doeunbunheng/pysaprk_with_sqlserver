@@ -1,0 +1,5 @@
+# Core
+pyspark==3.3.0
+
+# Optional: lets config.py read a local .env file (recommended)
+python-dotenv==1.0.1

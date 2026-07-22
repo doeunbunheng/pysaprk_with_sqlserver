@@ -1,0 +1,9 @@
+.env
+output/
+jars/*.jar
+__pycache__/
+*.pyc
+.venv/
+spark-warehouse/
+metastore_db/
+.env.example
